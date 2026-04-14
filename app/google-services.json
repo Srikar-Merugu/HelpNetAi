@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1043746201908",
+    "project_id": "helpnetai",
+    "storage_bucket": "helpnetai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043746201908:android:ed0a596889520f6a44c561",
+        "android_client_info": {
+          "package_name": "com.niraj.helpnetai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1043746201908-qit898979oku5nu2cu6oehsbfuioh0kd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMntq8LuAVQTQu3ABQR40Kj0Xg4FKGOR0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1043746201908-qit898979oku5nu2cu6oehsbfuioh0kd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

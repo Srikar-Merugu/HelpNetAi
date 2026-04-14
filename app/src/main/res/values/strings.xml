@@ -1,0 +1,148 @@
+<resources>
+    <string name="app_name">HelpNet</string>
+    <!-- This gets overridden by google-services.json. Replace with your Firebase Web Client ID -->
+    <string name="default_web_client_id">REPLACE_WITH_YOUR_WEB_CLIENT_ID</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="sign_up_with_google">Sign up with Google</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="send_reset_link">Send Reset Link</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="dont_have_account">Don\'t have an account? </string>
+    <string name="already_have_account">Already have an account? </string>
+    <string name="enter_email_reset">Enter your email address and we\'ll send you a reset link.</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_subtitle">Sign in to access your emergency services</string>
+    <string name="create_account">Create Account</string>
+    <string name="create_account_subtitle">Set up your emergency profile</string>
+    <string name="or_continue_with">OR</string>
+    <string name="logout">Sign Out</string>
+
+    <!-- Home -->
+    <string name="home">Home</string>
+    <string name="are_you_in_emergency">Are you in an\nemergency?</string>
+    <string name="sos_instruction">Long Press SOS or Use\nCheck-In to Share Location.</string>
+    <string name="sos_description">Press the SOS button; your live location will be shared with your emergency contacts</string>
+    <string name="sos">SOS</string>
+    <string name="press_hold_3_seconds">Press and Hold\n3 Seconds</string>
+    <string name="system_status">System Status:</string>
+    <string name="status_active">Active</string>
+    <string name="live_location">Live Location:</string>
+    <string name="area_safety_score">AREA SAFETY\nSCORE</string>
+    <string name="detailed_categories">Detailed Categories</string>
+    <string name="proactive_safety">Proactive Safety &amp; Planning</string>
+
+    <!-- Categories -->
+    <string name="medical">Medical</string>
+    <string name="fire">Fire</string>
+    <string name="accident">Accident</string>
+    <string name="police">Police</string>
+    <string name="rescue">Rescue</string>
+    <string name="disaster">Disaster</string>
+
+    <!-- Contacts -->
+    <string name="contacts">Contacts</string>
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="no_contacts">No emergency contacts yet</string>
+    <string name="no_contacts_subtitle">Add contacts who should be notified in an emergency</string>
+    <string name="pick_from_contacts">Pick from Contacts</string>
+    <string name="enter_manually">Or enter manually</string>
+    <string name="contact_name">Contact Name</string>
+    <string name="contact_phone">Phone Number</string>
+    <string name="relationship">Relationship</string>
+    <string name="save_contact">Save Contact</string>
+    <string name="delete_contact">Delete Contact</string>
+    <string name="contact_deleted">Contact deleted</string>
+    <string name="undo">UNDO</string>
+    <string name="government_emergency">Government Emergency</string>
+    <string name="quick_dial">Quick Dial</string>
+
+    <!-- Emergency Numbers -->
+    <string name="police_number">100</string>
+    <string name="fire_number">101</string>
+    <string name="ambulance_number">102</string>
+    <string name="disaster_number">108</string>
+    <string name="women_helpline_number">1091</string>
+    <string name="national_emergency_number">112</string>
+    <string name="police_label">Police</string>
+    <string name="fire_label">Fire</string>
+    <string name="ambulance_label">Ambulance</string>
+    <string name="disaster_label">Disaster</string>
+    <string name="women_helpline_label">Women Helpline</string>
+    <string name="national_emergency_label">National Emergency</string>
+
+    <!-- Safety Tips -->
+    <string name="safety_tips">Safety Tips</string>
+    <string name="first_aid_guides">First Aid Guides</string>
+    <string name="emergency_preparedness">Emergency Preparedness</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="blood_type">Blood Type</string>
+    <string name="allergies">Allergies</string>
+    <string name="medical_conditions">Medical Conditions</string>
+    <string name="emergency_info">Emergency Medical Info</string>
+    <string name="app_settings">App Settings</string>
+    <string name="delete_account">Delete Account</string>
+    <string name="version">Version</string>
+    <string name="about">About HelpNet</string>
+    <string name="privacy_policy">Privacy Policy</string>
+
+    <!-- SOS Messages -->
+    <string name="sos_message_template">🚨 EMERGENCY SOS! I need help!\nMy current location:\nhttps://maps.google.com/?q=%1$f,%2$f\n\n— Sent via HelpNet Emergency App</string>
+    <string name="sos_sending">Sending SOS alerts…</string>
+    <string name="sos_sent">SOS alerts sent to %1$d contacts!</string>
+    <string name="sos_failed">Failed to send some SOS alerts</string>
+    <string name="sos_no_contacts">No emergency contacts! Add contacts first.</string>
+    <string name="sos_no_location">Unable to get location. Please enable GPS.</string>
+
+    <!-- Permissions -->
+    <string name="permission_location_title">Location Permission Required</string>
+    <string name="permission_location_message">HelpNet needs your location to share with emergency contacts when you trigger SOS.</string>
+    <string name="permission_sms_title">SMS Permission Required</string>
+    <string name="permission_sms_message">HelpNet needs SMS permission to send your location to emergency contacts.</string>
+    <string name="permission_contacts_title">Contacts Permission Required</string>
+    <string name="permission_contacts_message">HelpNet needs access to your contacts to add emergency contacts.</string>
+    <string name="permission_phone_title">Phone Permission Required</string>
+    <string name="permission_phone_message">HelpNet needs phone permission to make emergency calls.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="go_to_settings">Go to Settings</string>
+
+    <!-- General -->
+    <string name="ok">OK</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+    <string name="call">Call</string>
+    <string name="message">Message</string>
+
+    <!-- Relationships -->
+    <string name="rel_family">Family</string>
+    <string name="rel_friend">Friend</string>
+    <string name="rel_neighbor">Neighbor</string>
+    <string name="rel_doctor">Doctor</string>
+    <string name="rel_other">Other</string>
+
+    <!-- Safe Walk -->
+    <string name="safe_walk_checkin">SAFE-WALK &amp; CHECK-IN</string>
+    <string name="safe_walk_desc">Set timer for taxi/walk; alerts contacts if not checked in</string>
+    <string name="first_aid_title">FIRST AID GUIDES</string>
+    <string name="first_aid_desc">Essential procedures for common medical emergencies (CPR, Wound care, Burn guide)</string>
+    <string name="deactivate_checkin">Deactivate Check-in</string>
+    <string name="activate_checkin">Activate Check-in</string>
+</resources>

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpNet - Privacy Policy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #E53935;
+            --primary-dark: #C62828;
+            --bg: #0F1117;
+            --surface: #1A1C25;
+            --surface-alt: #22252F;
+            --text: #E8E8EC;
+            --text-muted: #9A9AAF;
+            --border: #2D303A;
+            --accent: #FF6B6B;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, #1a1a2e 60%, var(--bg) 100%);
+            padding: 80px 20px 60px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(229,57,53,0.08) 0%, transparent 50%);
+            animation: pulse 8s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 1; }
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            position: relative;
+            background: linear-gradient(135deg, #fff, var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            position: relative;
+        }
+
+        .hero .badge {
+            display: inline-block;
+            margin-top: 16px;
+            padding: 6px 16px;
+            background: rgba(229,57,53,0.15);
+            border: 1px solid rgba(229,57,53,0.3);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: var(--accent);
+            position: relative;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px 80px;
+        }
+
+        .section {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 24px;
+            transition: border-color 0.3s ease;
+        }
+
+        .section:hover {
+            border-color: rgba(229,57,53,0.3);
+        }
+
+        .section h2 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section h2 .icon {
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .section h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 20px 0 10px;
+            color: var(--accent);
+        }
+
+        .section p {
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+
+        .section ul {
+            padding-left: 20px;
+            margin-bottom: 12px;
+        }
+
+        .section ul li {
+            color: var(--text-muted);
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        .section ul li strong {
+            color: var(--text);
+        }
+
+        .permission-grid {
+            display: grid;
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .permission-card {
+            background: var(--surface-alt);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px 20px;
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+        }
+
+        .permission-card .p-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: rgba(229,57,53,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .permission-card .p-name {
+            font-weight: 600;
+            color: #fff;
+            font-size: 0.95rem;
+            margin-bottom: 4px;
+        }
+
+        .permission-card .p-desc {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            line-height: 1.5;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 640px) {
+            .hero h1 { font-size: 1.8rem; }
+            .section { padding: 24px 18px; }
+            .container { padding: 24px 16px 60px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>🛡️ HelpNet Privacy Policy</h1>
+        <p class="subtitle">Your safety and privacy are our top priority</p>
+        <div class="badge">Effective Date: April 14, 2026</div>
+    </div>
+
+    <div class="container">
+
+        <div class="section">
+            <h2><span class="icon">📋</span> Introduction</h2>
+            <p>
+                HelpNet ("we," "our," or "us") is a personal safety and emergency SOS application designed to help users quickly alert their emergency contacts during critical situations. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.
+            </p>
+            <p>
+                By downloading and using HelpNet, you agree to the collection and use of information in accordance with this policy. If you do not agree, please do not use the application.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">📊</span> Information We Collect</h2>
+
+            <h3>1. Personal Information (Provided by You)</h3>
+            <ul>
+                <li><strong>Account Information:</strong> Name, email address, and profile photo when you register or sign in with Google.</li>
+                <li><strong>Emergency Contacts:</strong> Names and phone numbers of contacts you add to receive SOS alerts.</li>
+            </ul>
+
+            <h3>2. Automatically Collected Information</h3>
+            <ul>
+                <li><strong>Location Data:</strong> Precise GPS location (latitude and longitude) when you trigger an SOS alert or when the location tracking service is active. This is used to share your real-time location with your emergency contacts.</li>
+                <li><strong>Device Information:</strong> Device model, operating system version, and unique device identifiers for analytics and crash reporting.</li>
+            </ul>
+
+            <h3>3. Information from Third-Party Services</h3>
+            <ul>
+                <li><strong>Google Sign-In:</strong> If you sign in with Google, we receive your Google account name, email, and profile picture as authorized by you.</li>
+                <li><strong>Firebase:</strong> We use Google Firebase for authentication, cloud data storage (Firestore), and file storage (Firebase Storage).</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🔐</span> App Permissions</h2>
+            <p>HelpNet requires the following permissions to function. Each permission is used strictly for the purpose described below:</p>
+
+            <div class="permission-grid">
+                <div class="permission-card">
+                    <div class="p-icon">📍</div>
+                    <div>
+                        <div class="p-name">Precise Location (GPS)</div>
+                        <div class="p-desc">Used to determine your exact location during an SOS emergency so it can be shared with your emergency contacts via SMS and stored securely for your safety records.</div>
+                    </div>
+                </div>
+                <div class="permission-card">
+                    <div class="p-icon">📍</div>
+                    <div>
+                        <div class="p-name">Approximate Location (Network)</div>
+                        <div class="p-desc">Used as a fallback when GPS is unavailable, to still provide an approximate location for emergency alerts.</div>
+                    </div>
+                </div>
+                <div class="permission-card">
+                    <div class="p-icon">💬</div>
+                    <div>
+                        <div class="p-name">Send SMS</div>
+                        <div class="p-desc">Used to send emergency SOS text messages containing your location and distress message directly to your saved emergency contacts.</div>
+                    </div>
+                </div>
+                <div class="permission-card">
+                    <div class="p-icon">📞</div>
+                    <div>
+                        <div class="p-name">Make Phone Calls</div>
+                        <div class="p-desc">Used to enable one-tap emergency calling to local emergency services (e.g., 112, 100) or to your listed emergency contacts.</div>
+                    </div>
+                </div>
+                <div class="permission-card">
+                    <div class="p-icon">👥</div>
+                    <div>
+                        <div class="p-name">Read Contacts</div>
+                        <div class="p-desc">Used to allow you to quickly select emergency contacts from your phone's contact list when adding them to your HelpNet safety circle.</div>
+                    </div>
+                </div>
+                <div class="permission-card">
+                    <div class="p-icon">🌐</div>
+                    <div>
+                        <div class="p-name">Internet Access</div>
+                        <div class="p-desc">Required to communicate with Firebase for authentication, storing your profile and emergency contacts, and syncing data across devices.</div>
+                    </div>
+                </div>
+                <div class="permission-card">
+                    <div class="p-icon">📶</div>
+                    <div>
+                        <div class="p-name">Network State</div>
+                        <div class="p-desc">Used to check if you are connected to the internet before attempting to sync data or send cloud-based alerts.</div>
+                    </div>
+                </div>
+                <div class="permission-card">
+                    <div class="p-icon">📳</div>
+                    <div>
+                        <div class="p-name">Vibrate</div>
+                        <div class="p-desc">Used to provide haptic feedback when you trigger the SOS button, confirming the alert has been activated.</div>
+                    </div>
+                </div>
+                <div class="permission-card">
+                    <div class="p-icon">⚙️</div>
+                    <div>
+                        <div class="p-name">Foreground Service (Location)</div>
+                        <div class="p-desc">Used to keep the location tracking service running while the SOS alert is active, even if the app is in the background, ensuring your emergency contacts receive continuous location updates.</div>
+                    </div>
+                </div>
+                <div class="permission-card">
+                    <div class="p-icon">🔔</div>
+                    <div>
+                        <div class="p-name">Post Notifications</div>
+                        <div class="p-desc">Used to show a persistent notification when the location tracking foreground service is active during an SOS event, as required by Android.</div>
+                    </div>
+                </div>
+                <div class="permission-card">
+                    <div class="p-icon">🔄</div>
+                    <div>
+                        <div class="p-name">Receive Boot Completed</div>
+                        <div class="p-desc">Reserved for future use to automatically restart the safety monitoring service after a device reboot.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🎯</span> How We Use Your Information</h2>
+            <ul>
+                <li><strong>Emergency Alerts:</strong> To send your real-time GPS location and SOS messages to your designated emergency contacts via SMS.</li>
+                <li><strong>Account Management:</strong> To create and manage your user profile, authenticate your identity, and store your emergency contact list.</li>
+                <li><strong>App Functionality:</strong> To provide core features such as SOS triggering, safety tips, and contact management.</li>
+                <li><strong>Service Improvement:</strong> To identify and fix bugs, improve app performance, and enhance user experience.</li>
+            </ul>
+            <p><strong>We do NOT use your data for:</strong></p>
+            <ul>
+                <li>Advertising or marketing purposes</li>
+                <li>Selling or renting to third parties</li>
+                <li>Tracking your location when the app is not actively in use for SOS</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🤝</span> Data Sharing & Third Parties</h2>
+            <p>We do not sell, trade, or rent your personal information to anyone. Your information may be shared only in the following limited circumstances:</p>
+            <ul>
+                <li><strong>Emergency Contacts:</strong> Your location and emergency message are shared with the contacts you have explicitly added in the app.</li>
+                <li><strong>Firebase (Google):</strong> Your account data, emergency contacts, and profile information are stored on Google Firebase. Google's privacy policy applies: <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>.</li>
+                <li><strong>Legal Requirements:</strong> We may disclose your information if required by law, regulation, or legal process.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🔒</span> Data Security</h2>
+            <p>
+                We implement industry-standard security measures to protect your data, including:
+            </p>
+            <ul>
+                <li>All data transmitted between the app and Firebase is encrypted using TLS/SSL.</li>
+                <li>Firebase Authentication is used for secure user sign-in.</li>
+                <li>Firestore Security Rules restrict data access to authenticated users only.</li>
+                <li>Location data is only collected when you actively trigger an SOS or when the foreground service is running.</li>
+            </ul>
+            <p>While we strive to protect your information, no method of electronic transmission or storage is 100% secure. We cannot guarantee absolute security.</p>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">📦</span> Data Retention</h2>
+            <p>
+                We retain your personal data for as long as your account is active. If you wish to delete your account and associated data, you can do so by contacting us at the email address below. Upon account deletion, we will remove your personal data from our active servers within 30 days.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">👶</span> Children's Privacy</h2>
+            <p>
+                HelpNet is not intended for use by children under the age of 13. We do not knowingly collect personal information from children under 13. If we discover that we have inadvertently collected information from a child under 13, we will delete it immediately.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">✏️</span> Changes to This Policy</h2>
+            <p>
+                We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Effective Date." We encourage you to review this page periodically. Continued use of the app after changes are posted constitutes acceptance of the updated policy.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">📧</span> Contact Us</h2>
+            <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us:</p>
+            <ul>
+                <li><strong>Developer:</strong> Niraj Sahani</li>
+                <li><strong>Email:</strong> <a href="mailto:nirajsahani@helpnet.app">nirajsahani@helpnet.app</a></li>
+                <li><strong>App:</strong> HelpNet - Emergency SOS</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 HelpNet. All rights reserved.</p>
+        <p style="margin-top: 8px;">Built with ❤️ for your safety</p>
+    </div>
+
+</body>
+</html>

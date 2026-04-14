@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="primary">#1B2838</color>
+    <color name="primary_dark">#0D1B2A</color>
+    <color name="primary_light">#2C3E50</color>
+    <color name="primary_variant">#34495E</color>
+
+    <!-- Accent Colors -->
+    <color name="accent">#E63946</color>
+    <color name="accent_dark">#C62828</color>
+    <color name="accent_light">#FF6B6B</color>
+
+    <!-- SOS Colors -->
+    <color name="sos_red">#E63946</color>
+    <color name="sos_red_dark">#B71C1C</color>
+    <color name="sos_red_glow">#33E63946</color>
+    <color name="sos_ring_outer">#1AE63946</color>
+    <color name="sos_gradient_start">#FF6B35</color>
+    <color name="sos_gradient_center">#E63946</color>
+    <color name="sos_gradient_end">#C62828</color>
+
+    <!-- Status Colors -->
+    <color name="safety_green">#2EC4B6</color>
+    <color name="safety_green_dark">#1A936F</color>
+    <color name="warning_orange">#FF6B35</color>
+    <color name="warning_yellow">#FFB400</color>
+    <color name="info_blue">#3B82F6</color>
+    <color name="success_green">#10B981</color>
+    <color name="error_red">#EF4444</color>
+
+    <!-- Category Card Colors -->
+    <color name="cat_medical">#E63946</color>
+    <color name="cat_medical_bg">#1AE63946</color>
+    <color name="cat_fire">#FF6B35</color>
+    <color name="cat_fire_bg">#1AFF6B35</color>
+    <color name="cat_accident">#FFB400</color>
+    <color name="cat_accident_bg">#1AFFB400</color>
+    <color name="cat_police">#3B82F6</color>
+    <color name="cat_police_bg">#1A3B82F6</color>
+    <color name="cat_rescue">#2EC4B6</color>
+    <color name="cat_rescue_bg">#1A2EC4B6</color>
+    <color name="cat_disaster">#8B5CF6</color>
+    <color name="cat_disaster_bg">#1A8B5CF6</color>
+
+    <!-- Surface & Background -->
+    <color name="background">#F0F2F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F8F9FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#E8ECF0</color>
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1B2838</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_tertiary">#94A3B8</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_accent">#FFFFFF</color>
+    <color name="text_hint">#B0BEC5</color>
+    <color name="text_link">#3B82F6</color>
+
+    <!-- Input Colors -->
+    <color name="input_background">#F8F9FA</color>
+    <color name="input_stroke">#E0E0E0</color>
+    <color name="input_stroke_focused">#1B2838</color>
+
+    <!-- Bottom Nav -->
+    <color name="bottom_nav_background">#FFFFFF</color>
+    <color name="bottom_nav_active">#E63946</color>
+    <color name="bottom_nav_inactive">#94A3B8</color>
+
+    <!-- Auth Gradient -->
+    <color name="auth_gradient_start">#0D1B2A</color>
+    <color name="auth_gradient_center">#1B2838</color>
+    <color name="auth_gradient_end">#2C3E50</color>
+
+    <!-- Safety Score -->
+    <color name="score_high">#2EC4B6</color>
+    <color name="score_medium">#FFB400</color>
+    <color name="score_low">#E63946</color>
+
+    <!-- Status Bar -->
+    <color name="status_bar">#0D1B2A</color>
+    <color name="nav_bar">#FFFFFF</color>
+
+    <!-- Shimmer -->
+    <color name="shimmer_base">#E0E0E0</color>
+    <color name="shimmer_highlight">#F5F5F5</color>
+
+    <!-- Standard -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

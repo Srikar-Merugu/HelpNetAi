@@ -5,6 +5,10 @@
         android:icon="@android:drawable/ic_menu_myplaces"
         android:title="@string/home" />
     <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@android:drawable/ic_menu_mapmode"
+        android:title="@string/dashboard" />
+    <item
         android:id="@+id/contactsFragment"
         android:icon="@android:drawable/ic_menu_my_calendar"
         android:title="@string/contacts" />

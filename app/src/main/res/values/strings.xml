@@ -30,6 +30,7 @@
 
     <!-- Home -->
     <string name="home">Home</string>
+    <string name="dashboard">Dashboard</string>
     <string name="are_you_in_emergency">Are you in an\nemergency?</string>
     <string name="sos_instruction">Long Press SOS or Use\nCheck-In to Share Location.</string>
     <string name="sos_description">Press the SOS button; your live location will be shared with your emergency contacts</string>
